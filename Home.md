@@ -1,1 +1,7 @@
-Welcome to the healthEat wiki!
+# healthEat wiki
+
+healthEat helps people who manage food allergies meet their nutrient targets: search USDA FoodData Central, log meals, and see weekly nutrient bands and allergen alerts.
+
+- [Design](Design): the UML class diagram of the data model
+- Live app: https://healtheat-web.vercel.app
+- Repository: https://github.com/song856854132/healthEat
